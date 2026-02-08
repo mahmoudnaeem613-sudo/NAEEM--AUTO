@@ -1,0 +1,9 @@
+
+{
+  "name": "Y-N AUTO - Smart Car Diagnostics",
+  "description": "A high-tech automotive diagnostic tool that connects to your car via Bluetooth, analyzes performance with Gemini AI, and finds nearby service centers.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
